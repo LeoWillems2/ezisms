@@ -15,17 +15,6 @@
 - Wil je een leeg ISMS, mail dan naar info @ ezisms.nl.
 - Demo-omgevingen draaien maximaal 14 dagen.
 
-
-# Laatste nieuws #
-
-## AI assisted gouden pad oefeningen: ##
-- Zet een correcte KPI cyclus op.
-- Zet een goede interne audit op.
-- Zet een risico-trend op.
-
-## OIDC support ##
-- OIDC support voor Entra ID en Google Workspace
-
 # VMhost of bare metal requirements: #
 
 Je zet altijd eerst een ontwikkelomgeving op. Dat staat hieronder.
